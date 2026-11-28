@@ -15,6 +15,16 @@
  */
 window.DONOTPOSE_PIECES = [
   {
+    slug: "alisa",
+    number: "5",
+    name: "Alisa",
+    date: "September 20 2026",
+    profession: "Painter",
+    image: "work/alisa/assets/alisa-thumbnail-opt.jpg",
+    alt: "Alisa",
+    latest: true,
+  },
+  {
     slug: "brett",
     number: "4",
     name: "Brett",
@@ -22,7 +32,6 @@ window.DONOTPOSE_PIECES = [
     profession: "Furniture Designer",
     image: "work/brett/assets/brett-thumbnail-opt.png",
     alt: "Brett Paulin",
-    latest: true,
   },
   {
     slug: "victor",
