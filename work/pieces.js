@@ -18,7 +18,7 @@ window.DONOTPOSE_PIECES = [
     slug: "alisa",
     number: "5",
     name: "Alisa",
-    date: "September 20 2026",
+    date: "November 27 2026",
     profession: "Painter",
     image: "work/alisa/assets/alisa-thumbnail-opt.jpg",
     alt: "Alisa",
