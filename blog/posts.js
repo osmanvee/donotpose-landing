@@ -20,6 +20,6 @@ window.DONOTPOSE_POSTS = [
     slug: "notes-august-2026",
     date: "August 7 2026",
     title: "#1 Notes",
-    excerpt: "Motivation, and fasciation with photographers.",
+    excerpt: "Motivation, and fascination with photographers.",
   },
 ];

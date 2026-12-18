@@ -13,7 +13,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=Instrument+Serif:ital@0;1&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Ancizar+Serif:ital,wght@0,400;0,500;1,400&family=DM+Sans:wght@300;400;500&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
@@ -21,14 +21,41 @@
   </head>
   <body>
     <header class="site-header site-header--home">
-      <a
-        class="contact-btn"
-        href="https://form.typeform.com/to/Ouv8cyXo"
-        target="_blank"
-        rel="noreferrer"
-      >
-        Contact
-      </a>
+      <div class="header-actions">
+        <a
+          class="social-icon"
+          href="https://www.instagram.com/donotpose/"
+          target="_blank"
+          rel="noreferrer"
+          aria-label="DoNotPose on Instagram"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+            <circle cx="12" cy="12" r="4"></circle>
+            <circle class="instagram__dot" cx="17.4" cy="6.7" r="1"></circle>
+          </svg>
+        </a>
+        <a
+          class="social-icon social-icon--youtube"
+          href="https://www.youtube.com/@donotpose"
+          target="_blank"
+          rel="noreferrer"
+          aria-label="DoNotPose on YouTube"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="6" width="18" height="12" rx="4"></rect>
+            <path d="M10 9l5 3-5 3z"></path>
+          </svg>
+        </a>
+        <a
+          class="contact-btn"
+          href="https://form.typeform.com/to/Ouv8cyXo"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Contact
+        </a>
+      </div>
     </header>
 
     <main>
@@ -53,45 +80,13 @@
             />
           </h1>
           <p class="manifesto">
-            A series of unposed street interviews, showcasing local artists and
-            their work. Produced by Osman.
+            A series of unposed mini interviews, showcasing local artists,
+            their work, process and thoughts on Art in the modern age. Produced
+            by Osman.
           </p>
 
           <p class="hero__note">No use of AI in the video editing process.</p>
-          <a
-            class="instagram hero__cta"
-            href="https://www.instagram.com/donotpose/"
-            target="_blank"
-            rel="noreferrer"
-            aria-label="Watch DoNotPose on Instagram"
-          >
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <rect x="3" y="3" width="18" height="18" rx="5"></rect>
-              <circle cx="12" cy="12" r="4"></circle>
-              <circle class="instagram__dot" cx="17.4" cy="6.7" r="1"></circle>
-            </svg>
-            <span>Watch now</span>
-          </a>
-
-          <a
-          class="instagram youtube hero__cta"
-          href="https://www.youtube.com/@donotpose"
-          target="_blank"
-          rel="noreferrer"
-          aria-label="Watch DoNotPose on YouTube"
-        >
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <rect x="3" y="6" width="18" height="12" rx="4"></rect>
-            <path d="M10 9l5 3-5 3z"></path>
-          </svg>
-          <span>Watch on YouTube</span>
-        </a>
         </div>
-
-        <a class="scroll-cue" href="#stories">
-          <span>Interviews</span>
-          <span aria-hidden="true">↓</span>
-        </a>
       </section>
 
       <div class="home-board">
