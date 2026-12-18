@@ -368,7 +368,8 @@ a {
   text-transform: uppercase;
 }
 
-.home-board__main .section-label {
+.home-board__main .section-label,
+.notes .section-label {
   max-width: none;
   margin: 0 34px 28px;
   color: var(--ink);
@@ -503,13 +504,12 @@ a {
   position: sticky;
   top: 0;
   max-height: 100vh;
-  padding: 80px 28px 60px;
+  padding: 72px 28px 60px;
   overflow-y: auto;
   border-left: 1px solid var(--line);
 }
 
 .notes .section-label {
-  max-width: none;
   margin: 0 0 28px;
 }
 
@@ -1094,7 +1094,7 @@ footer {
   .notes {
     position: static;
     max-height: none;
-    padding: 0 34px 100px;
+    padding: 56px 34px 100px;
     overflow: visible;
     border-top: 1px solid var(--line);
     border-left: 0;
@@ -1152,11 +1152,17 @@ footer {
   }
 
   .notes {
-    padding: 0 20px 90px;
+    padding: 48px 20px 90px;
+  }
+
+  .home-board__main .section-label,
+  .notes .section-label {
+    margin: 0 0 20px;
   }
 
   .home-board__main .section-label {
-    margin: 0 20px 20px;
+    margin-left: 20px;
+    margin-right: 20px;
   }
 
   .section-label {
