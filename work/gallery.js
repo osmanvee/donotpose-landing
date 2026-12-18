@@ -1,7 +1,7 @@
 /**
- * Selected work galleries for interview pages.
- * Keys match artist folder names under work/.
- * Files live in work/<artist>/work/
+ * Selected work galleries for interview / Behind The Shot pages.
+ * Keys match the page folder name.
+ * Files live in ./work/ next to that page's index.html.
  */
 window.DONOTPOSE_GALLERIES = {
   alisa: ["01.jpg", "02.jpg", "03.jpg", "04.jpg", "05.jpg", "06.jpg"],
@@ -19,4 +19,13 @@ window.DONOTPOSE_GALLERIES = {
     "08.jpg",
   ],
   xavier: ["01.jpg", "02.jpg"],
+  "stefano-bosso": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg",
+  ],
 };

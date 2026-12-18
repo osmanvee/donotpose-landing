@@ -13,6 +13,7 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
 }
 
 body {
@@ -21,6 +22,7 @@ body {
   background: var(--ground);
   font-family: var(--sans);
   font-weight: 300;
+  overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -1101,11 +1103,9 @@ footer {
 
 @media (max-width: 700px) {
   .site-header {
-    right: 20px;
-    left: 20px;
-  }
-
-  .site-header {
+    left: 0;
+    right: auto;
+    width: 100%;
     padding: 22px 20px;
   }
 
@@ -1113,14 +1113,25 @@ footer {
     width: 110px;
   }
 
+  .hero {
+    min-height: 72svh;
+    padding: 88px 20px 36px;
+    place-items: center;
+  }
+
   .logo {
-    width: min(82vw, 360px);
+    width: min(78vw, 340px);
   }
 
   .manifesto {
     max-width: min(34rem, 92vw);
-    margin-top: 28px;
-    font-size: 1.05rem;
+    margin-top: 22px;
+    font-size: 1.02rem;
+    line-height: 1.65;
+  }
+
+  .hero__note {
+    margin-top: 4px;
   }
 
   .header-actions {
