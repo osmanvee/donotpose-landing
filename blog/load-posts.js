@@ -1,5 +1,5 @@
 (function () {
-  var list = document.getElementById("blog-list");
+  var list = document.getElementById("notes-list") || document.getElementById("blog-list");
   var posts = window.DONOTPOSE_POSTS || [];
 
   if (!list) return;
@@ -9,17 +9,17 @@
       var href = "blog/" + post.slug + "/index.html";
 
       return (
-        '<article class="blog-entry">' +
-        '<a class="blog-entry__link" href="' +
+        '<article class="notes-entry">' +
+        '<a class="notes-entry__link" href="' +
         href +
         '">' +
-        '<span class="blog-entry__date">' +
+        '<span class="notes-entry__date">' +
         post.date +
         "</span>" +
-        '<span class="blog-entry__title">' +
+        '<span class="notes-entry__title">' +
         post.title +
         "</span>" +
-        '<span class="blog-entry__excerpt">' +
+        '<span class="notes-entry__excerpt">' +
         post.excerpt +
         "</span>" +
         "</a>" +

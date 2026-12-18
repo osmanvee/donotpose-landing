@@ -4,10 +4,30 @@
 
   if (!grid) return;
 
+  function initials(name) {
+    return String(name || "")
+      .split(/\s+/)
+      .filter(Boolean)
+      .slice(0, 2)
+      .map(function (part) {
+        return part.charAt(0).toUpperCase();
+      })
+      .join("");
+  }
+
   grid.innerHTML = pieces
     .map(function (piece) {
       var href = "work/" + piece.slug + "/index.html";
       var title = piece.number + ". " + piece.name;
+      var media = piece.image
+        ? '<img src="' +
+          piece.image +
+          '" alt="' +
+          (piece.alt || piece.name) +
+          '" loading="lazy" decoding="async" />'
+        : '<span class="story__placeholder" aria-hidden="true">' +
+          initials(piece.name) +
+          "</span>";
 
       return (
         '<article class="story">' +
@@ -17,14 +37,8 @@
         title +
         '">' +
         '<span class="story__image">' +
-        (piece.latest
-          ? '<span class="story__latest">Latest</span>'
-          : "") +
-        '<img src="' +
-        piece.image +
-        '" alt="' +
-        (piece.alt || piece.name) +
-        '" loading="lazy" decoding="async" />' +
+        (piece.latest ? '<span class="story__latest">Latest</span>' : "") +
+        media +
         "</span>" +
         '<span class="story__meta">' +
         (piece.date

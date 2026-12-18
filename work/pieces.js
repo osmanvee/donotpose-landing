@@ -7,22 +7,40 @@
  * Fields:
  *   number     — shown as "1. Xavier"
  *   name       — artist / subject name
- *   date       — shown above the title
+ *   date       — shown above the title (optional)
  *   profession — line under the title
  *   slug       — folder name under work/
- *   image      — path from the site root
+ *   image      — path from site root, usually assets/thumbnails/... (optional)
  *   latest     — optional; shows "Latest" on the thumbnail
  */
 window.DONOTPOSE_PIECES = [
+  {
+    slug: "trystan",
+    number: "7",
+    name: "Trystan",
+    date: "December 12 2026",
+    profession: "Mural Artist · Vancouver",
+    image: "assets/thumbnails/Trystan-thumbnail.png",
+    alt: "Trystan",
+    latest: true,
+  },
+  {
+    slug: "jahan",
+    number: "6",
+    name: "Jahan",
+    date: "November 30 2026",
+    profession: "Street Photographer · Toronto",
+    image: "assets/thumbnails/jahan-thumbnail.png",
+    alt: "Jahan",
+  },
   {
     slug: "alisa",
     number: "5",
     name: "Alisa",
     date: "November 27 2026",
     profession: "Painter",
-    image: "work/alisa/assets/alisa-thumbnail-opt.jpg",
+    image: "assets/thumbnails/alisa-thumbnail-opt.jpg",
     alt: "Alisa",
-    latest: true,
   },
   {
     slug: "brett",
@@ -30,7 +48,7 @@ window.DONOTPOSE_PIECES = [
     name: "Brett",
     date: "October 15 2026",
     profession: "Furniture Designer",
-    image: "work/brett/assets/brett-thumbnail-opt.png",
+    image: "assets/thumbnails/brett-thumbnail-opt.png",
     alt: "Brett Paulin",
   },
   {
@@ -39,7 +57,7 @@ window.DONOTPOSE_PIECES = [
     name: "Victor",
     date: "August 29 2026",
     profession: "Film-only photographer",
-    image: "work/victor/assets/victor-mora-thumbnail-opt.jpg",
+    image: "assets/thumbnails/victor-mora-thumbnail-opt.jpg",
     alt: "Victor",
   },
   {
@@ -48,7 +66,7 @@ window.DONOTPOSE_PIECES = [
     name: "Bernie",
     date: "August 18 2026",
     profession: "Gardener, landscape artist, musician, filmmaker",
-    image: "work/bernie/assets/bernie-thumb-opt.jpg",
+    image: "assets/thumbnails/bernie-thumb-opt.jpg",
     alt: "Bernie",
   },
   {
@@ -57,7 +75,7 @@ window.DONOTPOSE_PIECES = [
     name: "Xavier",
     date: "August 6 2026",
     profession: "Motion Photographer",
-    image: "work/xavier/assets/xavier-thumbnail-opt.jpg",
+    image: "assets/thumbnails/xavier-thumbnail-opt.jpg",
     alt: "Xavier",
   },
 ];

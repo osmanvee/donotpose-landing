@@ -94,15 +94,28 @@
         </a>
       </section>
 
-      <section class="stories" id="stories" aria-label="Interviews">
-        <p class="section-label">Interviews</p>
-        <div class="story-grid" id="story-grid"></div>
-      </section>
+      <div class="home-board">
+        <div class="home-board__main">
+          <section class="stories" id="stories" aria-label="Interviews">
+            <p class="section-label">Interviews</p>
+            <div class="story-grid" id="story-grid"></div>
+          </section>
 
-      <section class="blog" id="blog" aria-label="Blog">
-        <p class="section-label">Blog</p>
-        <div class="blog-list" id="blog-list"></div>
-      </section>
+          <section class="behind" id="behind" aria-label="Behind The Shot">
+            <p class="section-label">Behind The Shot</p>
+            <p class="section-intro">
+              Online audio interviews where photographers narrate over their
+              iconic photos.
+            </p>
+            <div class="story-grid" id="behind-grid"></div>
+          </section>
+        </div>
+
+        <aside class="notes" id="notes" aria-label="Notes">
+          <p class="section-label">Notes</p>
+          <div class="notes-list" id="notes-list"></div>
+        </aside>
+      </div>
     </main>
 
     <footer>
@@ -111,6 +124,8 @@
 
     <script src="work/pieces.js"></script>
     <script src="work/load-work.js"></script>
+    <script src="behind/shots.js"></script>
+    <script src="behind/load-shots.js"></script>
     <script src="blog/posts.js"></script>
     <script src="blog/load-posts.js"></script>
     <script src="analytics/config.js"></script>
