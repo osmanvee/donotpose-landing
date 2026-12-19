@@ -210,10 +210,10 @@ a {
 .hero {
   position: relative;
   display: grid;
-  min-height: 100svh;
+  min-height: 84svh;
   place-items: center;
   overflow: hidden;
-  padding: 80px 24px 80px;
+  padding: 80px 24px 64px;
   background: #1a1a1a;
 }
 
@@ -345,14 +345,14 @@ a {
 }
 
 .home-board {
+  border-top: 1px solid var(--line);
+}
+
+.home-board__row {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(240px, 300px);
   align-items: start;
   border-top: 1px solid var(--line);
-}
-
-.home-board__main {
-  min-width: 0;
 }
 
 .stories {
@@ -368,7 +368,8 @@ a {
   text-transform: uppercase;
 }
 
-.home-board__main .section-label,
+.stories .section-label,
+.behind .section-label,
 .notes .section-label {
   max-width: none;
   margin: 0 34px 28px;
@@ -537,8 +538,8 @@ a {
 }
 
 .behind {
+  min-width: 0;
   padding: 56px 0 80px;
-  border-top: 1px solid var(--line);
 }
 
 .section-intro {
@@ -1237,7 +1238,7 @@ footer {
 }
 
 @media (max-width: 1100px) {
-  .home-board {
+  .home-board__row {
     grid-template-columns: 1fr;
   }
 
@@ -1305,12 +1306,14 @@ footer {
     padding: 48px 20px 90px;
   }
 
-  .home-board__main .section-label,
+  .stories .section-label,
+  .behind .section-label,
   .notes .section-label {
     margin: 0 0 20px;
   }
 
-  .home-board__main .section-label {
+  .stories .section-label,
+  .behind .section-label {
     margin-left: 20px;
     margin-right: 20px;
   }
